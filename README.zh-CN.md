@@ -4,19 +4,19 @@
 
 在 Linux C++ 应用中发现 PNDrive 执行器、读取位置和速度，并发送运动指令。
 
-[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Home-zh-CN) · [发布说明](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+[![SDK](https://img.shields.io/github/v/release/XboticsTech/xbotics_actuator_sdk_cpp?label=SDK)](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest) · [Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Home-zh-CN) · [历史版本](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
-## 下载 v1.5.1
+## 下载最新稳定版
 
 在目标设备上运行 `dpkg --print-architecture`，按输出结果选择下方的安装包。每个包都包含预编译库、头文件和 CMake 示例。
 
 | 命令输出 | 平台 | 下载 |
 |---|---|---|
-| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
-| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
-| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
+| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-x86_64.tar.gz) |
+| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-arm64.tar.gz) |
+| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-armv7l.tar.gz) |
 
-[SHA-256 校验文件](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [校验与解压步骤](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration-zh-CN)
+[SHA-256 校验文件](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-sha256.txt) · [校验与解压步骤](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration-zh-CN)
 
 ## 离线验证
 
@@ -29,12 +29,7 @@ cmake --build build --parallel
 ./build/sdk_version
 ```
 
-两个库的版本号应一致。
-
-```text
-C++ SDK 1.5.1
-Core 1.5.1
-```
+确认 `C++ SDK` 和 `Core` 两行的版本号都与所下载的版本一致。
 
 ## 接入设备与开发
 

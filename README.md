@@ -4,19 +4,19 @@
 
 Discover PNDrive actuators, read position and velocity, and send motion commands from a Linux C++ application.
 
-[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release notes](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+[![SDK](https://img.shields.io/github/v/release/XboticsTech/xbotics_actuator_sdk_cpp?label=SDK)](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest) · [Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [All releases](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
-## Download v1.5.1
+## Download the latest stable release
 
 Run `dpkg --print-architecture` on the target device. Choose the matching archive below. Each includes the libraries, headers and CMake examples.
 
 | Command output | Platform | Download |
 |---|---|---|
-| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
-| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
-| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
+| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-x86_64.tar.gz) |
+| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-arm64.tar.gz) |
+| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-actuator-sdk-cpp-linux-armv7l.tar.gz) |
 
-[SHA-256 checksums](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [Verify and extract the archive](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration)
+[SHA-256 checksums](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest/download/xbotics-sha256.txt) · [Verify and extract the archive](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration)
 
 ## Check the SDK offline
 
@@ -29,12 +29,7 @@ cmake --build build --parallel
 ./build/sdk_version
 ```
 
-Both libraries should report the same version.
-
-```text
-C++ SDK 1.5.1
-Core 1.5.1
-```
+Check that both `C++ SDK` and `Core` report the version you downloaded.
 
 ## Next steps
 
