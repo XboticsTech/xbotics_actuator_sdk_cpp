@@ -2,7 +2,7 @@
 
 # Xbotics actuator SDK for C++
 
-[English Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
 Discover PNDrive actuators, read group feedback and prepare motion commands. This distribution contains prebuilt shared libraries, public API headers, CMake integration and two client examples. The SDK implementation is private.
 
