@@ -2,27 +2,25 @@
 
 # Xbotics 执行器 C++ SDK
 
-[中文指南](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Home-zh-CN) · [下载 v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+在 Linux C++ 应用中发现 PNDrive 执行器、读取位置和速度，并发送运动指令。
 
-使用 C++ SDK 发现 PNDrive 执行器、读取分组反馈并准备运动指令。本仓库提供预编译动态库、公开接口头文件、CMake 配置和两个调用示例。SDK 实现源码保存在私有仓库中。
+[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Home-zh-CN) · [发布说明](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
-可下载目标平台对应的压缩包，或克隆本仓库获取全部三种架构的文件。
+## 下载 v1.5.1
 
-仓库已更名为 `xbotics_actuator_sdk_cpp`。为兼容现有项目，1.5.1 版保留了原压缩包文件名、`PNDrive::Cpp` 构建目标、`Pnd` 命名空间和动态库名称。
+在目标设备上运行 `dpkg --print-architecture`，按输出结果选择下方的安装包。每个包都包含预编译库、头文件和 CMake 示例。
 
-## 下载安装包
-
-| 目标平台 | Ubuntu ABI | 下载 |
+| 命令输出 | 平台 | 下载 |
 |---|---|---|
-| Linux x86_64 | amd64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
-| Linux ARM64 | arm64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
-| Linux ARMv7 hard-float | armhf | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
+| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
+| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
+| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
 
-[SHA-256 校验文件](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [校验与安装](wiki/Integration-zh-CN.md)
+[SHA-256 校验文件](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [校验与解压步骤](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration-zh-CN)
 
-## 离线快速上手
+## 离线验证
 
-在 Ubuntu 22.04 上，进入解压后的 SDK 目录或仓库根目录，使用 CMake 3.14 或更高版本和兼容 GCC 11 的工具链编译示例。
+在 Ubuntu 22.04 上，进入解压后的目录运行以下命令。此步骤无需连接执行器或配置认证信息。
 
 ```sh
 sudo apt-get install build-essential cmake libssl3 libuv1
@@ -31,13 +29,19 @@ cmake --build build --parallel
 ./build/sdk_version
 ```
 
-两行版本号均应显示 `1.5.1`。此检查无需连接执行器或提供认证凭据。
+两个库的版本号应一致。
 
-连接设备前，请先阅读[设备发现与认证说明](wiki/Discovery-and-feedback-zh-CN.md)，再运行[反馈读取示例](examples/read_feedback.cpp)。请使用同一版本的动态库和头文件。
+```text
+C++ SDK 1.5.1
+Core 1.5.1
+```
 
-## 文档与许可
+## 接入设备与开发
 
-- [中文离线文档](wiki/Home-zh-CN.md)
-- [接口速查](wiki/API-zh-CN.md)
-- [故障排查](wiki/Troubleshooting-zh-CN.md)
-- [SDK 许可证](LICENSE)与[第三方许可声明](licenses/)
+- [读取第一帧反馈](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Discovery-and-feedback-zh-CN)，无需发送运动指令。
+- [接入 CMake 工程](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration-zh-CN)，链接 `PNDrive::Cpp`。
+- [排查常见问题](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Troubleshooting-zh-CN)，包括缺少动态库、找不到设备和反馈超时。
+
+---
+
+[接口速查](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/API-zh-CN) · [离线文档](wiki/Home-zh-CN.md) · [许可证](LICENSE) · [第三方声明](licenses/)

@@ -1,28 +1,26 @@
 **English** · [简体中文](README.zh-CN.md)
 
-# Xbotics actuator SDK for C++
+# Xbotics Actuator SDK for C++
 
-[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+Discover PNDrive actuators, read position and velocity, and send motion commands from a Linux C++ application.
 
-Discover PNDrive actuators, read group feedback and prepare motion commands. This distribution contains prebuilt shared libraries, public API headers, CMake integration and two client examples. The SDK implementation is private.
+[Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release notes](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
-Download the archive for your platform or clone this repository for all three architectures.
+## Download v1.5.1
 
-The repository is now `xbotics_actuator_sdk_cpp`. Version 1.5.1 retains its archive names, `PNDrive::Cpp` target, `Pnd` namespace and library names for compatibility.
+Run `dpkg --print-architecture` on the target device. Choose the matching archive below. Each includes the libraries, headers and CMake examples.
 
-## Downloads
-
-| Target | Ubuntu ABI | Package |
+| Command output | Platform | Download |
 |---|---|---|
-| Linux x86_64 | amd64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
-| Linux ARM64 | arm64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
-| Linux ARMv7 hard-float | armhf | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
+| `amd64` | Linux x86_64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
+| `arm64` | Linux ARM64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
+| `armhf` | Linux ARMv7 hard-float | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
 
-[SHA-256 checksums](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [Verification and installation](wiki/Integration.md)
+[SHA-256 checksums](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [Verify and extract the archive](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration)
 
-## Offline quick start
+## Check the SDK offline
 
-From the extracted package or repository root on Ubuntu 22.04, build the client examples with CMake 3.14+ and a GCC 11-compatible toolchain.
+On Ubuntu 22.04, open the extracted folder and run the following commands. This check needs no actuator or credentials.
 
 ```sh
 sudo apt-get install build-essential cmake libssl3 libuv1
@@ -31,13 +29,19 @@ cmake --build build --parallel
 ./build/sdk_version
 ```
 
-Both version lines should report `1.5.1`. No hardware or credentials are needed for this check.
+Both libraries should report the same version.
 
-For device access, review [discovery and authentication](wiki/Discovery-and-feedback.md) before using the [feedback example](examples/read_feedback.cpp). The SDK requires the matching native libraries and headers from this release.
+```text
+C++ SDK 1.5.1
+Core 1.5.1
+```
 
-## Documentation and notices
+## Next steps
 
-- [Offline Wiki](wiki/Home.md)
-- [Public API reference](wiki/API.md)
-- [Troubleshooting](wiki/Troubleshooting.md)
-- [SDK license](LICENSE) and [third-party notices](licenses/)
+- [Read your first feedback frame](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Discovery-and-feedback) — configure authentication and run the example without sending motion commands.
+- [Integrate with CMake](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Integration) — link your application to `PNDrive::Cpp`.
+- [Troubleshoot a problem](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Troubleshooting) — check library paths, device discovery and timeouts.
+
+---
+
+[API reference](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/API) · [Offline guide](wiki/Home.md) · [License](LICENSE) · [Third-party notices](licenses/)
