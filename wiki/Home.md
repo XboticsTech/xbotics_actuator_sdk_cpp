@@ -1,6 +1,6 @@
-# PNDrive C++ SDK 1.5.1
+# Xbotics actuator C++ SDK 1.5.1
 
-[下载预编译包 · Downloads](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/tag/v1.5.1) · [仓库 · Repository](https://github.com/XboticsTech/pnd_actuator_sdk_cpp) · [Python SDK](https://github.com/XboticsTech/pnd_actuator_sdk_python)
+[下载预编译包 · Downloads](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [仓库 · Repository](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
 首次使用建议先运行离线版本检查，再接入执行器网络读取反馈。支持 Linux x86_64、ARM64 和 ARMv7 hard-float。示例不会发送运动命令。
 

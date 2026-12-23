@@ -1,20 +1,22 @@
-# PNDrive actuator SDK for C++
+# Xbotics actuator SDK for C++
 
-[GitHub Wiki · 中英文指南](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/pnd_actuator_sdk_python)
+[GitHub Wiki · 中英文指南](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
 Discover PNDrive actuators, read group feedback and prepare motion commands. This distribution contains prebuilt shared libraries, public API headers, CMake integration and two client examples. The SDK implementation is private.
 
 本仓库提供执行器 C++ SDK 预编译动态库、接口头文件、CMake 配置和调用示例。无需编译 SDK。可直接下载对应平台的压缩包，或克隆仓库获取全部架构。
 
+The repository is now `xbotics_actuator_sdk_cpp`. Version 1.5.1 retains its archive names, `PNDrive::Cpp` target, `Pnd` namespace and library names for compatibility.
+
 ## Downloads
 
 | Target | Ubuntu ABI | Package |
 |---|---|---|
-| Linux x86_64 | amd64 | [x86_64.tar.gz](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
-| Linux ARM64 | arm64 | [arm64.tar.gz](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
-| Linux ARMv7 hard-float | armhf | [armv7l.tar.gz](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
+| Linux x86_64 | amd64 | [x86_64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-x86_64.tar.gz) |
+| Linux ARM64 | arm64 | [arm64.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-arm64.tar.gz) |
+| Linux ARMv7 hard-float | armhf | [armv7l.tar.gz](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/pnd-actuator-sdk-cpp-1.5.1-linux-armv7l.tar.gz) |
 
-[SHA-256 checksums](https://github.com/XboticsTech/pnd_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [Verification and installation](wiki/Integration.md)
+[SHA-256 checksums](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/download/v1.5.1/SHA256SUMS) · [Verification and installation](wiki/Integration.md)
 
 ## Offline quick start
 
