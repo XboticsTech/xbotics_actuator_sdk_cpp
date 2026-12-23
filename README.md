@@ -1,10 +1,12 @@
+**English** · [简体中文](README.zh-CN.md)
+
 # Xbotics actuator SDK for C++
 
-[English Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [中文指南](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki/Home-zh-CN) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
+[English Wiki](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/wiki) · [Release v1.5.1](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/tag/v1.5.1) · [Python SDK](https://github.com/XboticsTech/xbotics_actuator_sdk_python)
 
 Discover PNDrive actuators, read group feedback and prepare motion commands. This distribution contains prebuilt shared libraries, public API headers, CMake integration and two client examples. The SDK implementation is private.
 
-本仓库提供执行器 C++ SDK 预编译动态库、接口头文件、CMake 配置和调用示例。无需编译 SDK。可直接下载对应平台的压缩包，或克隆仓库获取全部架构。
+Download the archive for your platform or clone this repository for all three architectures.
 
 The repository is now `xbotics_actuator_sdk_cpp`. Version 1.5.1 retains its archive names, `PNDrive::Cpp` target, `Pnd` namespace and library names for compatibility.
 
@@ -35,7 +37,7 @@ For device access, review [discovery and authentication](wiki/Discovery-and-feed
 
 ## Documentation and notices
 
-- [Offline Wiki](wiki/Home.md) · [中文离线文档](wiki/Home-zh-CN.md)
+- [Offline Wiki](wiki/Home.md)
 - [Public API reference](wiki/API.md)
 - [Troubleshooting](wiki/Troubleshooting.md)
 - [SDK license](LICENSE) and [third-party notices](licenses/)
