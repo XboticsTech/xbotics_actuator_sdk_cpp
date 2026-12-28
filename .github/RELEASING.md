@@ -1,9 +1,16 @@
-# Publishing a stable SDK release
+# Stable SDK releases
 
-1. Commit the public headers, client examples and prebuilt libraries for all three targets. Keep the implementation private. Update the guides only when usage changes.
-2. From a clean checkout on Linux with Git, GNU coreutils and binutils, run `bash .github/package-release.sh ../sdk-assets`. Use a new output directory. The script packages HEAD and checks the ELF architectures.
-3. Verify each archive in its own empty directory with the matching checksum manifest. Build and run `sdk_version` on each target or under emulation. Both lines must match the intended tag without the leading `v`.
-4. Draft a GitHub release at the tested commit. Use a new stable version tag, add the changelog and upload the three archives and `xbotics-sha256.txt` together. Keep these four names unchanged. Do not overwrite older releases.
-5. Publish as the latest stable release only when all four assets are ready. Check the three download links and checksum link in the README without signing in. The release badge can take a few minutes to refresh.
+The [latest stable release](https://github.com/XboticsTech/xbotics_actuator_sdk_cpp/releases/latest) is the supported download for customers. The `main` branch can include documentation or binaries prepared for a future release. Updating it leaves the stable download links unchanged.
 
-Pre-releases should remain marked as pre-releases. In release notes, use tag-specific links so older versions remain reproducible.
+## Release process
+
+1. Maintainers review the public headers, examples, documentation and prebuilt libraries for all three targets. The implementation stays private.
+2. The release pipeline checks the C++ SDK and core versions on Linux x86_64, ARM64 and ARMv7 hard-float. All versions must match the new stable version.
+3. A protected upstream version tag starts publication. The pipeline packages the matching public commit and uploads all three archives and `xbotics-sha256.txt` to a draft.
+4. After verifying each upload, the pipeline publishes the new GitHub release as `vX.Y.Z` and checks the four download links without authentication. Existing releases are preserved.
+
+## Check a package locally
+
+On Linux with Git, GNU coreutils and binutils, run `bash .github/package-release.sh ../sdk-assets` from a clean checkout. Use a new output directory. This command packages the checked-out commit without creating a release.
+
+Verify each archive against the checksum manifest, then build and run `sdk_version` on the corresponding target or under emulation. Both lines should show the same version. For an official release, compare that version with its tag, excluding the leading `v`.
